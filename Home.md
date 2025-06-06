@@ -1,0 +1,1 @@
+# <p align="center" dir="auto">Welcome to the killmeOS wiki!</p>
