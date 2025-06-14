@@ -1,3 +1,6 @@
 <div align="center" dir="auto">
-  Licensed under Creative Commons Attribution 4.0
+ By: Kravataf, ivinexo1, CHAOTICFROSTY
+</div>
+<div align="center" dir="auto">
+ Join server: discord.gg/cTumjQQkUp
 </div>
