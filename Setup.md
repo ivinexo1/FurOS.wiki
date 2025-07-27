@@ -1,5 +1,7 @@
 ## How to setup
 
+## im moving this to the readme so just read it there
+
 ~ Tutorial for Linux users
 1. Clone the repository `git clone "https://github.com/ivinexo1/killmeOS/"`
 2. Install qemu:\
